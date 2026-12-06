@@ -2,6 +2,10 @@
   "_comment": "Featured public repos. Stars/forks/language come from the API; description here overrides GitHub.",
   "projects": [
     {
+      "repo": "horizon-mod-ports",
+      "description": "Mods for Horizon, the launcher: client utilities rewritten in Rust as WebAssembly. Collaborators wanted."
+    },
+    {
       "repo": "homeledger",
       "description": "Household expenses on the phone. Add Milk and ₹54 — the app picks category, merchant, and channel."
     },

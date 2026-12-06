@@ -51,6 +51,16 @@ I've worked on **Horizon**, a launcher, and I want to take it much further. It's
 - 🛠️ **Where help is welcome:** launcher features, UI/UX polish, performance, mod ports, testing, and docs.
 - 🤝 **Want in?** Open an issue or PR, or reach me on [LinkedIn](https://linkedin.com/in/abuzar310), [X](https://x.com/AbuzarFiroz01), or [email](mailto:abuzar@abuzarindustries.com). Beginners welcome — just say what you'd like to work on.
 
+<div align="center">
+<a href="https://github.com/abuzar310/horizon-mod-ports">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-horizon-mod-ports-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/card-horizon-mod-ports-light.svg">
+  <img src="assets/card-horizon-mod-ports-dark.svg" width="420" alt="Horizon mod ports">
+</picture>
+</a>
+</div>
+
 <br>
 
 <div align="center">
