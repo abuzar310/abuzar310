@@ -36,9 +36,20 @@ I build production web apps, business tooling, and open-source products end to e
 - 🏭 **Founder & Full Stack at [Abuzar Industries](https://abuzar-industries.vercel.app)**: quotations, invoices, and the public site that replaced paper paperwork.
 - 🏠 **[HomeLedger](https://homeledger-olive.vercel.app)**: household expenses on the phone. Add Milk and ₹54 — the app organises the rest.
 - 🛡️ **[OpenParental](https://github.com/abuzar310/openparental)**: consent-first parental controls for Android. Bypass-evident, not bypass-proof.
+- 🚀 **Horizon**: a launcher I've been building and want to make much better. Looking for people to build it with — see below.
 - 🔐 **[Vibe-Sec](https://github.com/abuzar310/vibe-sec)**: a Claude Code skill that checks AI-written code for the holes assistants keep introducing.
 - 🌱 **My mission:** ship things people actually use. Client sites, shop books, review funnels, tools.
 - 💬 Talk to me about **Next.js, Flutter, and building for a real business** — you'll have my full attention.
+
+<br>
+
+## 🚀 Horizon — let's build it together
+
+I've worked on **Horizon**, a launcher, and I want to take it much further. It's the project I'd most like to build **with other people** rather than alone.
+
+- 🧩 **Mods:** [horizon-mod-ports](https://github.com/abuzar310/horizon-mod-ports) — client utilities rewritten in Rust as WebAssembly mods for the Horizon registry.
+- 🛠️ **Where help is welcome:** launcher features, UI/UX polish, performance, mod ports, testing, and docs.
+- 🤝 **Want in?** Open an issue or PR, or reach me on [LinkedIn](https://linkedin.com/in/abuzar310), [X](https://x.com/AbuzarFiroz01), or [email](mailto:abuzar@abuzarindustries.com). Beginners welcome — just say what you'd like to work on.
 
 <br>
 
@@ -188,6 +199,7 @@ Every public repo, grouped. Featured cards above; this is the full shelf.
 | [openparental](https://github.com/abuzar310/openparental) · [live](https://openparental.vercel.app) | Consent-first parental controls. Bypass-evident, not bypass-proof. |
 | [zaru-tv-ui](https://github.com/abuzar310/zaru-tv-ui) | Apple TV-style home for Android TV / Google TV. Shipping 1.2. |
 | [zaru-os](https://github.com/abuzar310/zaru-os) | Zaru TV + Halo TV merged (Ambient, Tonight, Jarvis). Separate package so shipping Zaru TV stays untouched. |
+| [horizon-mod-ports](https://github.com/abuzar310/horizon-mod-ports) | Mods for Horizon, the launcher: client utilities in Rust → WebAssembly. Collaborators wanted. |
 | [badlovoice](https://github.com/abuzar310/badlovoice) | Realtime AI voice changer for browser + Android. Local privacy. |
 
 ### web & media
